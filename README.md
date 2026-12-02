@@ -42,8 +42,7 @@ Bài tập lớn môn **Học sâu** (Nhóm 6): đánh giá thực nghiệm gi�
 ├── README.md
 ├── .gitignore
 └── project_3_test/
-    ├── test_3_v3.ipynb                  # Notebook thực nghiệm chính (phiên bản hoàn chỉnh v3)
-    ├── test_3.ipynb                     # Notebook bản thử nghiệm ban đầu
+    ├── test_3_v3.ipynb                  # Notebook thực nghiệm 
     ├── Nhóm 6.pdf                       # Báo cáo hoàn chỉnh (PDF)
     ├── Slide_Bao_Cao_Chu_De_7.pptx      # Slide thuyết trình
     └── results_v2/
