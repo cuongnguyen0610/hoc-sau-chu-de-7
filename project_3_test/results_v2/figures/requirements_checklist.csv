@@ -1,0 +1,6 @@
+﻿Yêu cầu,Bằng chứng,Trạng thái
+1. Tối thiểu 2 baseline,baselines_results.csv (2 baseline),Đạt
+2. Trả lời bằng bằng chứng thực nghiệm,"rq1/rq2_results.csv, significance_results.csv, probe_results.csv",Đạt
+3. Ablation study,ablation_results.csv,Đạt
+4. Phân tích lỗi mẫu sai,"error_*.csv, preds_*.npz",Đạt
+5. Huấn luyện from scratch,Mọi mô hình khởi tạo ngẫu nhiên; không dùng trọng số/mô hình pre-train,Đạt (theo thiết kế)

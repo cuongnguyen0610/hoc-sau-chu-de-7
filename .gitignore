@@ -1,5 +1,6 @@
-# Dữ liệu lớn & cache
-*.csv
+# Dữ liệu gốc dung lượng lớn & cache
+HIGGS.csv
+HIGGS.csv.gz
 data_cache/
 
 # File tạm của Microsoft Office / Word / PowerPoint

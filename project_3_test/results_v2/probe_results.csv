@@ -1,0 +1,64 @@
+feature,source,layer,width,r2
+m_jj,Tuyến tính trên 21 đặc trưng thô,0,21,0.0768165072567063
+m_jjj,Tuyến tính trên 21 đặc trưng thô,0,21,0.1369455450726249
+m_lv,Tuyến tính trên 21 đặc trưng thô,0,21,0.12674774286318824
+m_jlv,Tuyến tính trên 21 đặc trưng thô,0,21,0.1975219192608244
+m_bb,Tuyến tính trên 21 đặc trưng thô,0,21,0.373760855374637
+m_wbb,Tuyến tính trên 21 đặc trưng thô,0,21,0.3827139782620188
+m_wwbb,Tuyến tính trên 21 đặc trưng thô,0,21,0.34873455814165555
+m_jj,MLP đã huấn luyện,1,512,0.1987638524579658
+m_jjj,MLP đã huấn luyện,1,512,0.26195206638639634
+m_lv,MLP đã huấn luyện,1,512,0.30331786110707026
+m_jlv,MLP đã huấn luyện,1,512,0.34466648326084814
+m_bb,MLP đã huấn luyện,1,512,0.671391687710361
+m_wbb,MLP đã huấn luyện,1,512,0.583683509501711
+m_wwbb,MLP đã huấn luyện,1,512,0.5489289548590661
+m_jj,MLP đã huấn luyện,2,256,0.15801454889421407
+m_jjj,MLP đã huấn luyện,2,256,0.23138116220070437
+m_lv,MLP đã huấn luyện,2,256,0.29580315208940167
+m_jlv,MLP đã huấn luyện,2,256,0.32479314469307674
+m_bb,MLP đã huấn luyện,2,256,0.6139120571772074
+m_wbb,MLP đã huấn luyện,2,256,0.5511692745509529
+m_wwbb,MLP đã huấn luyện,2,256,0.5252295724383271
+m_jj,MLP đã huấn luyện,3,128,0.09692117573342329
+m_jjj,MLP đã huấn luyện,3,128,0.17017980503301477
+m_lv,MLP đã huấn luyện,3,128,0.1257021691763336
+m_jlv,MLP đã huấn luyện,3,128,0.2611958656906995
+m_bb,MLP đã huấn luyện,3,128,0.5490444587121404
+m_wbb,MLP đã huấn luyện,3,128,0.4418966834720287
+m_wwbb,MLP đã huấn luyện,3,128,0.4423974052202897
+m_jj,MLP đã huấn luyện,4,64,0.05923269975584411
+m_jjj,MLP đã huấn luyện,4,64,0.11584460966840193
+m_lv,MLP đã huấn luyện,4,64,0.039268396424477436
+m_jlv,MLP đã huấn luyện,4,64,0.20602337054017272
+m_bb,MLP đã huấn luyện,4,64,0.41852173797244907
+m_wbb,MLP đã huấn luyện,4,64,0.34956229136597605
+m_wwbb,MLP đã huấn luyện,4,64,0.3606130134517581
+m_jj,MLP chưa huấn luyện,1,512,0.17461269963010628
+m_jjj,MLP chưa huấn luyện,1,512,0.2372790723599597
+m_lv,MLP chưa huấn luyện,1,512,0.20423083186147273
+m_jlv,MLP chưa huấn luyện,1,512,0.29573240769180975
+m_bb,MLP chưa huấn luyện,1,512,0.6038114594641945
+m_wbb,MLP chưa huấn luyện,1,512,0.5388115008038812
+m_wwbb,MLP chưa huấn luyện,1,512,0.5154357039803117
+m_jj,MLP chưa huấn luyện,2,256,0.13750985373842461
+m_jjj,MLP chưa huấn luyện,2,256,0.1976556573370183
+m_lv,MLP chưa huấn luyện,2,256,0.16962622303049035
+m_jlv,MLP chưa huấn luyện,2,256,0.24304291043618664
+m_bb,MLP chưa huấn luyện,2,256,0.4833148433132466
+m_wbb,MLP chưa huấn luyện,2,256,0.45832888435078634
+m_wwbb,MLP chưa huấn luyện,2,256,0.43665831885216455
+m_jj,MLP chưa huấn luyện,3,128,0.09362762551250647
+m_jjj,MLP chưa huấn luyện,3,128,0.14882021583277294
+m_lv,MLP chưa huấn luyện,3,128,0.12435714742443005
+m_jlv,MLP chưa huấn luyện,3,128,0.18482475900434792
+m_bb,MLP chưa huấn luyện,3,128,0.3393169561212299
+m_wbb,MLP chưa huấn luyện,3,128,0.3633343101169296
+m_wwbb,MLP chưa huấn luyện,3,128,0.34707450458428335
+m_jj,MLP chưa huấn luyện,4,64,0.06212843084218167
+m_jjj,MLP chưa huấn luyện,4,64,0.10503103082184151
+m_lv,MLP chưa huấn luyện,4,64,0.07826431316809856
+m_jlv,MLP chưa huấn luyện,4,64,0.13434211699253173
+m_bb,MLP chưa huấn luyện,4,64,0.21028700362482988
+m_wbb,MLP chưa huấn luyện,4,64,0.2702758019470426
+m_wwbb,MLP chưa huấn luyện,4,64,0.26685043122204355
