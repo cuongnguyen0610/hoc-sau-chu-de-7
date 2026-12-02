@@ -1,0 +1,107 @@
+{
+  "LightGBM|10000|ALL": {
+    "num_leaves": 32,
+    "learning_rate": 0.03852390770666669,
+    "min_child_samples": 59,
+    "subsample": 0.7651901069476881,
+    "colsample_bytree": 0.8998343840253493,
+    "reg_alpha": 0.13837502548892375,
+    "reg_lambda": 8.755320675001206
+  },
+  "MLP|10000|ALL": {
+    "dropout": 0.1054563366576581,
+    "lr": 0.0028408839605404725,
+    "weight_decay": 0.00021154290797261214,
+    "batch_size": 2048,
+    "hidden_dims": [
+      512,
+      256,
+      128,
+      64
+    ]
+  },
+  "LightGBM|100000|ALL": {
+    "num_leaves": 793,
+    "learning_rate": 0.030399172919624094,
+    "min_child_samples": 230,
+    "subsample": 0.9043000435097588,
+    "colsample_bytree": 0.7969332405387552,
+    "reg_alpha": 0.0663473387644554,
+    "reg_lambda": 3.1473690960621603
+  },
+  "MLP|100000|ALL": {
+    "dropout": 0.1054563366576581,
+    "lr": 0.0028408839605404725,
+    "weight_decay": 0.00021154290797261214,
+    "batch_size": 2048,
+    "hidden_dims": [
+      512,
+      256,
+      128,
+      64
+    ]
+  },
+  "LightGBM|1000000|ALL": {
+    "num_leaves": 603,
+    "learning_rate": 0.032047782950486374,
+    "min_child_samples": 387,
+    "subsample": 0.6854185922866836,
+    "colsample_bytree": 0.6913935335773059,
+    "reg_alpha": 2.011422186985792,
+    "reg_lambda": 4.203326842575526
+  },
+  "MLP|500000|ALL": {
+    "dropout": 0.1054563366576581,
+    "lr": 0.0028408839605404725,
+    "weight_decay": 0.00021154290797261214,
+    "batch_size": 2048,
+    "hidden_dims": [
+      512,
+      256,
+      128,
+      64
+    ]
+  },
+  "LightGBM|100000|LOW": {
+    "num_leaves": 228,
+    "learning_rate": 0.0355422253698191,
+    "min_child_samples": 126,
+    "subsample": 0.893664369784853,
+    "colsample_bytree": 0.9622639335900487,
+    "reg_alpha": 0.13318075245584698,
+    "reg_lambda": 9.848290556778448
+  },
+  "MLP|100000|LOW": {
+    "dropout": 0.1054563366576581,
+    "lr": 0.0028408839605404725,
+    "weight_decay": 0.00021154290797261214,
+    "batch_size": 2048,
+    "hidden_dims": [
+      512,
+      256,
+      128,
+      64
+    ]
+  },
+  "LightGBM|1000000|LOW": {
+    "num_leaves": 482,
+    "learning_rate": 0.046072288568816386,
+    "min_child_samples": 189,
+    "subsample": 0.8446346169016102,
+    "colsample_bytree": 0.7543712416176295,
+    "reg_alpha": 0.0023281955827536833,
+    "reg_lambda": 0.10017344625530544
+  },
+  "MLP|500000|LOW": {
+    "dropout": 0.1054563366576581,
+    "lr": 0.0028408839605404725,
+    "weight_decay": 0.00021154290797261214,
+    "batch_size": 2048,
+    "hidden_dims": [
+      512,
+      256,
+      128,
+      64
+    ]
+  }
+}

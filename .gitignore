@@ -1,0 +1,12 @@
+# Dữ liệu lớn & cache
+*.csv
+data_cache/
+
+# File tạm của Microsoft Office / Word / PowerPoint
+~$*
+
+# IDE & Python / Jupyter
+.vscode/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
